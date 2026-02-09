@@ -1,0 +1,58 @@
+{{ define "admin/profile.html"}} {{ template "header" . }}
+
+<!doctype html>
+<html lang="id">
+{{ template "header" . }}
+
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+  <!-- Header / Profile Info -->
+  <header class="bg-white bg-opacity-80 backdrop-blur-md shadow p-6 flex flex-col items-center">
+    <img src="https://i.pravatar.cc/100" alt="Avatar" class="w-24 h-24 rounded-full mb-4">
+    <h1 class="text-2xl font-semibold">Admin Name</h1>
+    <p class="text-gray-600">admin@example.com</p>
+  </header>
+
+  <!-- Main content -->
+  <main class="flex-1 p-6">
+    <div class="bg-white bg-opacity-80 backdrop-blur-md rounded-lg shadow p-6">
+      <h2 class="text-xl font-bold mb-4">Profile Info</h2>
+      <p>Detail akun, statistik, atau info tambahan bisa ditempatkan di sini.</p>
+    </div>
+  </main>
+
+  <!-- Bottom menu / navigation -->
+  <nav class="bg-white bg-opacity-80 backdrop-blur-md shadow-inner p-4 flex justify-around items-center">
+    <button class="flex flex-col items-center text-gray-700 hover:text-brown-700">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24"
+        stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12h18M3 6h18M3 18h18" />
+      </svg>
+      <span class="text-sm">Dashboard</span>
+    </button>
+    <button class="flex flex-col items-center text-gray-700 hover:text-brown-700">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24"
+        stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+      </svg>
+      <span class="text-sm">Settings</span>
+    </button>
+    <button id="logoutBtn" class="flex flex-col items-center text-gray-700 hover:text-red-600">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24"
+        stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1m0-10V5" />
+      </svg>
+      <span class="text-sm">Logout</span>
+    </button>
+  </nav>
+
+
+  <script src"/public/js/admin/profile.js">
+
+  </script>
+</body>
+
+</html>
+
+{{ end }}

@@ -1,0 +1,77 @@
+{{ define "user/profile.html" }}
+<div>
+  {{ template "header" . }}
+
+  <div class="min-h-screen bg-[var(--bg-main)] text-[var(--text-primary)]">
+    <!-- Navbar -->
+    <nav
+      class="bg-[var(--bg-card)] shadow-[var(--shadow-soft)] p-4 flex justify-between items-center"
+    >
+      <h1 class="text-2xl font-bold text-[var(--color-chocolate)]">
+        my<span class="text-[var(--color-primary)]">Bakery</span>
+      </h1>
+      <a
+        href="login.html"
+        class="text-[var(--color-primary)] font-medium hover:underline"
+        >Logout</a
+      >
+    </nav>
+
+    <!-- Profile Section -->
+    <div
+      class="max-w-3xl mx-auto mt-12 p-6 bg-[var(--bg-card)] rounded-[var(--border-radius-md)] shadow-[var(--shadow-soft)]"
+    >
+      <!-- Header -->
+      <div class="flex flex-col items-center mb-8">
+        <!-- Profile Image -->
+        <div
+          class="w-32 h-32 rounded-full overflow-hidden border-4 border-[var(--color-primary)] shadow-[var(--shadow-soft)]"
+        >
+          <img
+            src="https://via.placeholder.com/150"
+            alt="Profile"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <!-- Name & Username -->
+        <h2 class="mt-4 text-2xl font-bold text-[var(--color-chocolate)]">
+          John Doe
+        </h2>
+        <p class="text-sm text-[var(--text-secondary)]">@johnbakery</p>
+      </div>
+
+      <!-- Info -->
+      <div class="space-y-4 text-[var(--text-primary)]">
+        <div
+          class="flex justify-between p-4 bg-[var(--bg-section)] rounded-md border border-[var(--border-color)]"
+        >
+          <span class="font-medium">Email</span>
+          <span>john@example.com</span>
+        </div>
+        <div
+          class="flex justify-between p-4 bg-[var(--bg-section)] rounded-md border border-[var(--border-color)]"
+        >
+          <span class="font-medium">Member Since</span>
+          <span>January 2025</span>
+        </div>
+        <div
+          class="flex justify-between p-4 bg-[var(--bg-section)] rounded-md border border-[var(--border-color)]"
+        >
+          <span class="font-medium">Favorite Flavor</span>
+          <span>Chocolate</span>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="mt-6 flex justify-center">
+        <button
+          class="px-6 py-3 rounded-md font-semibold text-[var(--text-light)] bg-[var(--gradient-primary)] hover:opacity-90 transition"
+        >
+          Edit Profile
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}

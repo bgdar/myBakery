@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+{{ define "base/index.html"}} {{ template "header" . }}
+
+<body class="h-screen w-screen overflow-hidden font-sans">
+
+  <!-- Background Image -->
+  <div class="relative h-full w-full bg-cover bg-center"
+    style="background-image: url('https://images.unsplash.com/photo-1549931319-a545dcf3bc73');">
+
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-overlay"></div>
+
+    <!-- Content Wrapper -->
+    <div class="relative z-10 h-full w-full flex items-end justify-end p-8 md:p-16">
+
+      <!-- Text Content -->
+      <div class="max-w-xl text-right text-cream space-y-4">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+          Freshly Baked,<br />
+          <span class="text-[#f3d5b5]">Made With Love</span>
+        </h1>
+
+        <p class="text-base md:text-lg opacity-90">
+          Kami menyajikan roti dan kue terbaik dengan bahan pilihan,
+          dipanggang setiap hari untuk menghadirkan rasa yang hangat
+          dan penuh kenangan.
+        </p>
+
+        <div class="flex justify-end gap-4 pt-4">
+          <a href="/user/signIn"
+            class="px-6 py-3 rounded-full bg-[#f3d5b5] text-brownDark font-semibold hover:opacity-90 transition">
+            Login
+          </a>
+
+          <a href="/user/signUp"
+            class="px-6 py-3 rounded-full border border-[#f3d5b5] text-[#f3d5b5] font-semibold hover:bg-[#f3d5b5] hover:text-brownDark transition">
+            Register
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  {{ end }}
+
+</html>
